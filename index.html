@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hydra Şirketi</title>
+
+  <style>
+    /* GENEL AYARLAR */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+
+    /* ÜST MENÜ */
+    header {
+      background: #1e88e5;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 10;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.2);
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin-left: 20px;
+      font-size: 16px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      opacity: 0.7;
+    }
+
+    /* HERO */
+    .hero {
+      height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url("https://picsum.photos/1600/900");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 20px;
+      margin-top: 65px;
+    }
+
+    .hero h1 {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+
+    .btn {
+      background: #ff6f00;
+      padding: 12px 30px;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 20px;
+    }
+
+    .btn:hover {
+      opacity: 0.85;
+    }
+
+    /* ANA KUTU (CONTAINER) */
+    .container {
+      max-width: 1000px;
+      background: white;
+      margin: 40px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    }
+
+    /* HİZMET KARTLARI */
+    .cards {
+      display: flex;
+      gap: 20px;
+      margin-top: 20px;
+    }
+
+    .card {
+      flex: 1;
+      background: #e3f2fd;
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    /* FOOTER */
+    footer {
+      background: #413e3e;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* MOBİL UYUMLU */
+    @media (max-width: 768px) {
+      .cards {
+        flex-direction: column;
+      }
+
+      header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+      }
+
+      nav a {
+        margin: 10px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- ÜST MENÜ -->
+  <header>
+    <div class="logo">Hydra Şirketi</div>
+    <nav>
+      <a href="#hero">Ana Sayfa</a>
+      <a href="#hakkinda">Hakkında</a>
+      <a href="#hizmetler">Hizmetler</a>
+      <a href="#iletisim">İletişim</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <h1>Hoş Geldiniz</h1>
+    <p>Hydra Şirketinin Resmi Web Sitesi</p>
+    <a href="#hakkinda" class="btn">Keşfet</a>
+  </section>
+
+  <!-- HAKKINDA -->
+  <section id="hakkinda" class="container">
+    <h2>Hakkında</h2>
+    <p>
+      Hydra Şirketi 2022 yılında.. tarafından kurulmuştur.
+    </p>
+  </section>
+
+  <!-- HİZMETLER -->
+  <section id="hizmetler" class="container">
+    <h2>Hizmetler</h2>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Web Tasarım</h3>
+        <p>Modern ve mobil uyumlu web siteleri.</p>
+      </div>
+
+      <div class="card">
+        <h3>UI / UX Tasarım</h3>
+        <p>Kullanıcı dostu arayüz tasarımları.</p>
+      </div>
+
+      <div class="card">
+        <h3>SEO Optimizasyonu</h3>
+        <p>Google’da üst sıralara çıkmanıza yardımcı olur.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- İLETİŞİM -->
+  <section id="iletisim" class="container">
+    <h2>İletişim</h2>
+    <p>Mail: a*****2@gmail.com</p>
+  </section>
+
+  <!-- ALT KISIM -->
+  <footer>
+    <p>© 2025 Hydra Şirketi</p>
+  </footer>
+
+</body>
+</html>
